@@ -1,0 +1,83 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #FFF7F8;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center; /* Horizontal center */
+    align-items: center;
+}
+
+/*---------------- otp page -----------------*/
+
+.container-otp {
+    align-content: center;
+    justify-content: center;
+    border: .25vw solid #FFF6F7;
+    border-radius: 0.521vw;
+    filter: drop-shadow(0px 0px 4px #f095cb);
+    padding: 2vw;
+    background-color: #fff;
+    width: 30%;
+}
+
+.container-otp img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 20vw;    
+}
+
+.container-otp h2 {
+    font-family: "Onest", sans-serif;
+    color: #E84797;
+    text-align: center;
+}
+
+.container-otp p {
+    font-family: "Marcellus", sans-serif;
+    color: black;
+    font-size: 1rem;
+    text-align: center;
+}
+
+.otp-center .form-label {
+    font-family: "Onest", sans-serif;
+    display: block;
+    text-align: center;
+    font-size: 1.15rem;
+    margin-bottom: 0.5rem;
+    color: black;
+}
+
+.otp-center input[type="text"] {
+    display: block;
+    margin: 0 auto;
+    width: 20vw;
+}
+
+.btn-custom {
+    font-family: "Onest", sans-serif;
+    font-weight: bold;
+    display: block;
+    margin: 3vh auto 0 auto; 
+    /* margin-top: 5vh; */
+    font-size: 1.12rem;
+    background-color: #E84797;
+    color: #FFF6F7;
+    width: auto;
+    padding: .5vw 1vw;
+    border: none;
+    border-radius: 0.521vw;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.btn-custom:hover {
+    background-color: #be2e76;
+}
